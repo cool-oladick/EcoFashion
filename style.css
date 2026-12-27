@@ -404,3 +404,26 @@ menu {
   .section-photo { height: auto; }
   .container-photo .h2, .container-photo .p { width: auto !important; }
 }
+
+@media (max-width: 600px) {
+  menu { left: 8px; right: 8px; margin-top: 8px; }
+  .logo p { font-size: 18px; }
+  .menu-btn ul { gap: 6px; }
+  .buttons, .btn-prm { font-size: 13px; padding: 6px 10px; }
+  .account a:last-child { display: none; }   /* только аватар */
+
+  header { min-height: 100svh; padding: 200px 16px 32px; }
+  .h1-h4 h1 { font-size: 28px; letter-spacing: 0; }
+  .h1-h4 h4 { font-size: 16px; }
+  .header-btn { width: 120px; height: 120px; }
+
+  .section { padding: 48px 16px; }
+  .section-style { gap: 48px; }
+  .h2 { font-size: 28px; }
+  .box h4 { font-size: 18px; }
+  .section img { width: 160px; }
+  .box img { width: 50px; }
+  .section-buttons, .section-buttons-unisex { flex-direction: column; align-self: stretch; gap: 12px; }
+  .btn-prm-body, .btn-sec { display: flex; justify-content: center; min-height: 44px; align-items: center; }
+  .section-texts, .section-texts-unisex { padding: 0; }
+}
