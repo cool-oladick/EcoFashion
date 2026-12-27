@@ -1,477 +1,161 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/png" href="./images/icon.png" />
-    <link rel="stylesheet" href="animationstyle.css" />
-    <link id="path" rel="stylesheet" href="style-dark.css" />
-    <!-- <link rel="stylesheet" href="adaptiv.css"> -->
-    <title>EcoFashion</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Major+Mono+Display&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Головна</title>
 </head>
-<style>
-    .switch {
-        position: relative;
-        display: inline-block;
-        width: 60px;
-        height: 34px;
-        top: 45px;
-        margin-left: 20px;
-    }
-
-    .switch input {
-        opacity: 0;
-        width: 0;
-        height: 0;
-    }
-
-    .slider {
-        position: absolute;
-        cursor: pointer;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        background-color: #ccc;
-        transition: 0.4s;
-        border-radius: 34px;
-    }
-
-    .slider:before {
-        position: absolute;
-        content: "";
-        height: 26px;
-        width: 26px;
-        left: 4px;
-        bottom: 4px;
-        background-color: white;
-        transition: 0.4s;
-        border-radius: 50%;
-    }
-
-    input:checked+.slider {
-        background-color: #1f1f1f;
-    }
-
-    input:checked+.slider:before {
-        transform: translateX(26px);
-    }
-</style>
 
 <body>
-    <div class="progres-bar"></div>
-    <nav>
-        <a href="./index.html" class="logo"><img src="./images/icon.png" alt=""
-                class="icon" /><strong>EcoFashion</strong></a>
-        <div id="menu">
-            <input type="checkbox" id="menu_toggle">
-            <label for="menu_toggle" class="menu_btn"><span></span></label>
-            <ul class="menu">
-                <li>
-                    <a href="./index.html"><em>ГОЛОВНА</em></a>
-                </li>
-                <li>
-                    <a href="#about-us"><em>ПРО НАС</em></a>
-                </li>
-                <li>
-                    <a href="#sell-woman"><em>ЖІНОЧА КОЛЕКЦІЯ</em></a>
-                </li>
-                <li>
-                    <a href="#sell-men"><em>ЧОЛОВІЧА КОЛЕКЦІЯ</em></a>
-                </li>
-                <li>
-                    <a href="#contact"><em>КОНТАКТИ</em></a>
-                </li>
-                <!--  <button id="theme"
-                    type="button" onclick="changeCSS()"> theme</button>
-                -->
-            </ul>
-            <label class="switch">
-                <img id="img1" src="https://img.icons8.com/?size=100&id=Wdnu-edbShJS&format=png&color=000000" />
-                <input type="checkbox" id="themeToggle" onclick="changeCSS()" />
-                <span class="slider"></span>
-                <script src="script.js"></script> 
-            </label>
-        </div>
-    </nav>
+    <header>
+        <div class="header-box ">
+            <menu class="y-center glass">
+                <div class="logo y-center">
+                    <img src="./images/icon 1.png" alt="logo" class="logo">
+                    <p class="txt-logo">EcoFashion</p>
+                </div>
+                <div class="menu-btn y-center">
+                    <ul class="text-decoration-none">
+                        <li><a href="./index.html" class="buttons btn-glass text-decoration-none">Головна</a></li>
+                        <li><a href="./catalog.html" class="btn-prm btn-glass text-decoration-none">Каталог</a></li>
+                        <li><a href="./about.html" class="buttons btn-glass text-decoration-none">Про нас</a></li>
+                        <li><a href="./contacts.html" class="buttons btn-glass text-decoration-none">Контакти</a></li>
+                        <li><a href="./additional.html" class="buttons btn-glass text-decoration-none">Додатково</a>
+                        </li>
+                        <li><a href="./basket.html"><img src="./images/Shopping-cart.png" alt="basket"></a></li>
+                    </ul>
+                </div>
+                <div class="account">
+                    <a href="#"><img src="./images/Avatar.png" alt="account"></a>
+                    <a href="#">Акаунт</a>
+                </div>
+            </menu>
+            <section class="header-section">
+                <div class="header-text-bg">
+                    <p>EcoFashion</p>
+                </div>
+                <div class="HeadingBtn">
+                    <div class="h1-h4">
+                        <h1>ВІДЧУЙ СЕБЕ <br>ОСОБЛИВИМ</h1>
+                        <h4>Відкрий для себе колекцію, що підкреслять твою унікальність</h4>
+                    </div>
+                    <div class="header-btn y-center x-center">
+                        <a href="#" class="text-decoration-none">ОБРАТИ <br> СТИЛЬ</a>
+                    </div>
+                </div>
 
-    <div class="box-1" style="height: 800px">
-        <div class="home-page">
-            <h1 class="hed-h1-1">ВІДЧУЙ</h1>
-            <h1 class="hed-h1-2">СЕБЕ</h1>
-            <h1 class="hed-h1-3">ОСОБЛИВИМ</h1>
+            </section>
         </div>
 
-        <div class="block-p">
-            <p>
-                Відкрий для себе колекцію трендових речей, що підкреслять твою
-                унікальність
-            </p>
-        </div>
-        <div class="button">
-            <a href="#sell">ОБРАТИ <br />
-                СТИЛЬ</a>
-        </div>
-    </div>
-    <div class="block-img">
-        <img src="./images/ffdpgdd.png" alt="" />
-    </div>
+    </header>
 
-    <div class="box-2">
-        <h2>
-            ТВОЯ ІСТОРІЯ. <br />
-            ТВОЄ<br />
-            САМОВИРАЖЕННЯ.
-        </h2>
-        <h4>
-            Мода – це більше, ніж просто одяг. Це історія, яку ти розповідаєш світу.
-            Наша колекція створена, щоб підкреслити твою індивідуальність і стиль,
-            що не потребує пояснень.
-        </h4>
-    </div>
-    <div class="box-3">
-        <h2 class="h2-anim1-3">STYLE</h2>
-        <h2 class="h2-anim2-3">WITH A</h2>
-        <h2 class="h2-anim3-3">CONSCIENCE</h2>
-        <div class="block-icons">
-            <img src="./images/icons8-clothes-50.png" alt="" class="img-p-anim-3">
-            <img src="./images/icons8-handshake-30.png" alt="" width="50px" class="img-p-anim-3">
-            <img src="./images/icons8-ecology-50.png" alt="" class="img-p-anim-3">
-        </div>
-        <div class="block-box-3-p">
-            <p class="img-p-anim-3">SIZE-INCLUSIVE FASHION</p>
-            <p class="img-p-anim-3">ETHICALLY MADE</p>
-            <p class="img-p-anim-3">SUSTAINABLE MATERIALS</p>
-        </div>
-    </div>
-    <div class="box-5">
-        <h2 id="about-us">Про нас</h2>
-        <div class="wrap-box">
-            <p>Ми створюємо більше, ніж просто одяг – ми творимо майбутнє, де стиль і природа
-                гармонійно поєднуються.</p>
-            <p> Наш
-                бренд народився з ідеї, що мода може бути стильною, якісною та водночас відповідальною перед світом.</p>
-            <p> Ми
-                використовуємо лише екологічні матеріали, щоб мінімізувати вплив на довкілля.
-            </p>
-            <p>Наші тканини – це органічна бавовна, льон, перероблені волокна, які дають друге життя речам без шкоди для
-                природи. </p>
-            <p>Ми дбаємо про кожну деталь: від етичного виробництва до упаковки , що легко
-                піддається вторинній
-                переробці.
-                Але екологічність – це
-                лише частина нашої філософії. </p>
-            <p>Ми віримо, що справжній стиль – це не просто тренди, а мистецтво підкреслювати власну
-                унікальність.</p>
-            <p> Саме тому кожна річ нашої колекції – це поєднання мінімалізму, комфорту та позачасової елегантності.</p>
-            <p>Обираючи нас,ти обираєш не просто одяг. Ти стаєш частиною руху, що змінює світ ,
-                не відмовляючись від краси
-                та стилю. Давай разом зробимо моду свідомою!
-            </p>
-        </div>
-    </div>
-    <div class="box-6" id="sell">
-        <h2 class="box-6-h2" id="sell-woman">НОВИНКИ ЖІНОЧОЇ КОЛЕКЦІЇ:</h2>
-        <div class="contents">
-            <div class="box-content">
-                <div class="img-contents1">
-                    <img src="./images/new-dress-4.png" alt="">
+    <body>
+        <section class="section section-style">
+            <div class="style">
+                <h2 class="h2" style="text-align: right;">
+                    STYLE <br>
+                    WITH A <br>
+                    CONSCIENCE
+                </h2>
+            </div>
+            <div class="container">
+                <div class="box">
+                    <img src="./images/Rectangle 1.png" alt="img">
+                    <h4>SIZE-INCLUSIVE FASHION</h4>
                 </div>
-                <div class="text">
-                    <h5>Елегансія</h5>
-                    <p>40$</p>
+                <div class="box">
+                    <img src="./images/Rectangle 2.png" alt="img">
+                    <h4>ETHICALLY MADE</h4>
                 </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
+                <div class="box">
+                    <img src="./images/Rectangle 3.png" alt="img">
+                    <h4>SUSTAINABLE MATERIALS</h4>
                 </div>
             </div>
-            <div class="box-content">
-                <div class="img-contents2">
-                    <img src="./images/new-dress-6.png" alt="">
-                </div>
-                <div class="text">
-                    <h5> Королівна</h5>
-                    <p>35$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents3">
-                    <a href="#image3"><img src="./images/new-dress-1.png" alt=""></a>
-                </div>
-                <div class="text">
-                    <h5>Місячна Симфонія </h5>
-                    <p>30$</p>
+        </section>
+
+        <section class="section section-mens section-people">
+            <div><img src="./images/man.png" alt="img"></div>
+            <div class="section-texts">
+                <h2 class="h2">Простота, яка має характер</h2>
+                <div class="section-texts-p">
+                    <p class="p">Без зайвого шуму. Без компромісів. Лаконічний дизайн, якісні тканини та комфорт, який працює
+                        щодня.
+                    </p>
+                    <p class="p">Це одяг, який не потрібно пояснювати. <br> Він просто працює — і виглядає правильно.</p>
                 </div>
 
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
+                <div class="section-buttons">
+                    <div class="btn-prm-body">
+                        <a href="#">Переглянути <img src="./images/arrow_forward.png" alt=""></a>
+                    </div>
+                    <div class="btn-sec">
+                        <a href="#" style="color: #6B8F71;">Дивитися більше</a>
+                    </div>
                 </div>
             </div>
-            <div class="box-content">
-                <div class="img-contents4">
-                    <img src="./images/new-dress-8.png" alt="">
-                </div>
-                <div class="text">
-                    <h5>Червоне Вино </h5>
-                    <p>50$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents5">
-                    <img src="./images/new-dress-2.png" alt="">
-                </div>
-                <div class="text">
-                    <h5> Весняний Бриз </h5>
-                    <p>25$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents6">
-                    <img src="./images/new-dress-3.jpg" alt="">
-                </div>
-                <div class="text">
-                    <h5>Шовкова Мрія </h5>
-                    <p>30$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents1">
-                    <img src="./images/new-dress-7.png" alt="">
-                </div>
-                <div class="text">
-                    <h5>Темна Орхідея</h5>
-                    <p>40$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents2">
-                    <img src="./images/new-dress-9.png" alt="">
-                </div>
-                <div class="text">
-                    <h5> Опівнічна Тінь</h5>
-                    <p>35$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents3">
-                    <a href="#image3"><img src="./images/new-dress-5.png" alt=""></a>
-                </div>
-                <div class="text">
-                    <h5>Чорний Діамант</h5>
-                    <p>30$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-        </div>
-
-        <h2 class="box-6-h2" id="sell-men">НОВИНКИ ЧОЛОВІЧОЇ КОЛЕКЦІЇ:</h2>
-        <div class="contents">
-            <div class="box-content">
-                <div class="img-contents1">
-                    <img src="./images/men-1.png" alt="">
-                </div>
-                <div class="text">
-                    <h5>Графітова Елегантність</h5>
-                    <p>40$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents2">
-                    <img src="./images/men-3.png" alt="">
-                </div>
-                <div class="text">
-                    <h5> Міський Легенд</h5>
-                    <p>45$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents3">
-                    <a href="#image3"><img src="./images/men-2.png" alt=""></a>
-                </div>
-                <div class="text">
-                    <h5>Темний Принц </h5>
-                    <p>50$</p>
+            <div><img src="./images/img1.png" alt="img"></div>
+        </section>
+        <section class="section section-woman section-people">
+            <div><img src="./images/img2.png" alt="img"></div>
+            <div class="section-texts">
+                <h2 class="h2">Стиль, що говорить без слів</h2>
+                <div class="section-texts-p">
+                    <p class="p">Одяг — це не просто вигляд. Це відчуття себе.М’які тканини, продумані силуети та чесні
+                        матеріали, які не шкодять ні тобі, ні світу.
+                    </p>
+                    <p class="p">Ти не обираєш між “красиво” і “правильно”.Ти обираєш обидва.</p>
                 </div>
 
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
+                <div class="section-buttons">
+                    <div class="btn-prm-body">
+                        <a href="#">Дивитись колекцію <img src="./images/arrow_forward.png" alt=""></a>
+                    </div>
+                    <div class="btn-sec">
+                        <a href="#" style="color: #6B8F71;">Дивитися більше</a>
+                    </div>
                 </div>
             </div>
-            <div class="box-content">
-                <div class="img-contents4">
-                    <img src="./images/men-9.png" alt="">
-                </div>
-                <div class="text">
-                    <h5>Арктичний Шарм </h5>
-                    <p>55$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents5">
-                    <img src="./images/men-4.png" alt="">
-                </div>
-                <div class="text">
-                    <h5> Нічний Аристократ </h5>
-                    <p>60$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents6">
-                    <img src="./images/men-5.png" alt="">
-                </div>
-                <div class="text">
-                    <h5>Королівський Вибір </h5>
-                    <p>45$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents1">
-                    <img src="./images/men-7.png" alt="">
-                </div>
-                <div class="text">
-                    <h5>Штормовий Вітер</h5>
-                    <p>40$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents2">
-                    <img src="./images/men-8.png" alt="">
-                </div>
-                <div class="text">
-                    <h5> Тінь Самурая</h5>
-                    <p>35$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-            <div class="box-content">
-                <div class="img-contents3">
-                    <a href="#image3"><img src="./images/men-6.png" alt=""></a>
-                </div>
-                <div class="text">
-                    <h5>Перлина Стилю</h5>
-                    <p>66$</p>
-                </div>
-                <hr>
-                <div class="actions">
-                    <button class="add-to-cart">КОШИК</button>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="box-7">
-        <h2>ПРИДБАТИ РЕЧІ МОЖНА В МАГАЗИНІ ЗА АДРЕСОЮ:</h2>
-        <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2565.0549316946567!2d36.231831376738064!3d49.991579571508225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4127a0f1b04aa383%3A0x95193f4aa08177cb!2z0J3RltC60L7Qu9GM0YHRjNC60LjQuQ!5e0!3m2!1suk!2sde!4v1739884162853!5m2!1suk!2sde"
-            width="960" height="650" style="border:0; border-radius: 16px;" allowfullscreen="" loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </div>
-    <div class="box-9">
-        <video class="video" autoplay loop muted>
-            <source src="./video/video.mp4" type="video/mp4">
-        </video>
-        <div class="box-contacts">
-            <div class="contact" id="contact">
-                <h3>Реєструйся, щоб дізнаватись про все першим.
-                </h3>
-                <p>
-                    Отримуй новини про презентацію нових колекцій першим:
-                </p>
-                <p>
-                    <a href="./form.html">авторизуватися</a>
-                </p>
-            </div>
-            <div class="contact">
-                <h3>Виникли проблеми?</h3>
-                <p>
-                    Телефонуй на гарячу лінію EcoFashion:
-                </p>
-                <p><a href="tel:+380509056609">(+380) 50 123 45 67</a></p>
+            <div><img src="./images/woman.png" alt="img"></div>
+        </section>
+        <section class="section section-unisex section-people">
+            <div class="top-img"><img src="./images/woman2.png" alt="img"></div>
+            <div class="unisex-conteiner">
+                <div><img src="./images/img3.png" alt="img"></div>
+                <div class="section-texts-unisex">
+                    <h2 class="h2">Поза рамками</h2>
+                    <div class="section-texts-p">
+                        <p class="p">Стиль не має правил. І не має обмежень. Ці речі створені для свободи — руху, вибору,
+                            самовираження.
+                        </p>
+                        <p class="p">Менше поділу. Більше суті. Просто одяг, який підходить тобі.</p>
+                    </div>
 
+                    <div class="section-buttons-unisex">
+                        <div class="btn-prm-body">
+                            <a href="#">Відкрити <img src="./images/arrow_forward.png" alt=""></a>
+                        </div>
+                        <div class="btn-sec">
+                            <a href="#" style="color: #6B8F71;">Дивитися більше</a>
+                        </div>
+                    </div>
+                </div>
+                <div><img src="./images/img4.png" alt="img"></div>
             </div>
-            <div class="contact">
-                <h3>Хочете співпрацювати? </h3>
-                <p>Телефонуй за номером:</p>
-                <p><a href="tel:+380962420366">(+380) 96 123 45 67</a></p>
-                <h3>Або пиши нам на електронну адресу:</h3>
-                <p><a href="mailto:ecofashion@email.com">ecofashion@email.com</a></p>
+        </section>
+        <section class="section section-photo">
+            <div class="container-photo">
+                <h2 class="h2" style="color: #FFFFFF; width: 584px;">ТВОЯ ІСТОРІЯ.
+                    ТВОЄ САМОВИРАЖЕННЯ.
+                </h2>
+                <p class="p" style="color: #fff; width: 356px;">Мода – це більше, ніж просто одяг. Це історія, яку ти розповідаєш світу. Наша колекція створена, щоб
+                    підкреслити твою індивідуальність і стиль, що не потребує пояснень.</p>
             </div>
-        </div>
-    </div>
-
-    <div class="footer">
-        <p>
-            <strong>Завітай до наших соціальних мереж в:</strong>
-
-        </p> <br>
-
-        <table>
-            <tr>
-                <th><a href="https://www.instagram.com/"><img src="./images/instagram.png" alt=""></a></th>
-                <th><a href="https://www.youtube.com/"><img src="./images/youtube.png" alt="" alt=""></a></th>
-                <th><a href="https://www.facebook.com/"><img src="./images/facebook.png" alt="" alt=""></a></th>
-            </tr>
-        </table>
-
-        <p>&copy; 2025 Всі Права Захищені </p>
-    </div>
+        </section>
+    </body>
 </body>
 
 </html>
