@@ -420,4 +420,13 @@ menu {
   .menu-btn ul li, .menu-btn ul a { display: block; }
   .menu-btn ul a { padding: 10px; }
   .menu-btn ul img { margin: 0 auto; }
-}
+  .logo p { font-size: 16px !important;}
+  .logo img { width: 24px; height: 24px;}
+  #account-text{ display: none;}
+  .account { order: 2;}
+  .burger { position: relative; left: 40px;}
+  .h1-h4 { position: relative; top: 62px; text-align: justify; hyphens: auto; gap: 12px !important;}
+  .h1-h4 h4 { width: 178px !important; text-align: justify; hyphens: auto; }
+  .header-btn { text-align: justify; hyphens: auto; width: 92px!important; height: 92px !important; position: relative; top: -68px !important; left: 130px;}
+  .header-text-bg p { font-size: 12vw; display: flex; justify-content: center; position: relative; top: 62px; }
+  }
