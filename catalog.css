@@ -4,7 +4,14 @@ body.catalog { background: #161616; color: #fff; font-family: "Nunito", sans-ser
 #search { display: block; box-sizing: border-box; width: 100%; padding: 12px 24px; border: 0; border-radius: 24px; background: #444; color: #fff; font: inherit; text-align: center; }
 .catalog h1 { text-align: center; margin: 48px 0; font-size: 40px; color: #777; letter-spacing: .1em; }
 .catalog h2 { margin-top: 64px; margin-bottom: 32px; font-size: 32px; }
-#list { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 36px; }
+
+.list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+@media (max-width: 700px) {
+  .list { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}
+@media (max-width: 440px) {
+  .list { grid-template-columns: 1fr; }
+}
 .item { display: flex; flex-direction: column; background: #2b2b2b; border-radius: 12px; overflow: hidden; }
 .item[hidden] { display: none; }
 .item > img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
