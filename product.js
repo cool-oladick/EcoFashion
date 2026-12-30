@@ -1,4 +1,4 @@
-// 1. Все товары лежат в одном списке
+// Общий список: его читают и каталог, и страница товара
 const products = [
   { id: 'hoodie', name: 'Organic Cotton Hoodie', price: 49, photo: 'images/Organic-Cotton-Hoodie.png',
     description: 'М’яке худі з органічної бавовни для щоденного комфорту.' },
@@ -37,24 +37,3 @@ const products = [
     {id: 'reusablefabrictote', name: 'Reusable Fabric Tote', price: 12, photo: 'images/Reusable Fabric Tote.png',
     description: 'Мінімалістична еко-сумка для покупок і щоденних справ'}
 ];
-
-// 2. Берём id из адреса: product.html?id=cap
-const id = new URLSearchParams(location.search).get('id');
-const product = products.find(item => item.id === id) || products[0];
-
-// 3. Подставляем данные на страницу
-document.querySelector('#name').textContent = product.name;
-document.querySelector('#price').textContent = '€' + product.price;
-document.querySelector('#description').textContent = product.description;
-document.querySelector('#photo').src = product.photo;
-document.querySelector('#photo').alt = product.name;
-document.title = product.name + ' | EcoFashion';
-
-// 4. Выбор размера
-const sizes = document.querySelectorAll('.sizes button');
-sizes.forEach(button => {
-  button.addEventListener('click', () => {
-     sizes.forEach(b => b.classList.remove('active'));
-    button.classList.add('active');
-  });
-});
