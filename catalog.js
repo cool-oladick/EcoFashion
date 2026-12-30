@@ -3,7 +3,7 @@ const list = document.querySelector('#list');
 // Создаём по карточке на каждый товар
 function card(p) {
   return `
-  <article class="item">
+  <article class="item glass">
     <img src="${p.photo}" alt="${p.name}">
     <div class="item-body">
       <h3>${p.name}</h3>
