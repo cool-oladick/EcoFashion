@@ -1,7 +1,8 @@
 const list = document.querySelector('#list');
 
 // Создаём по карточке на каждый товар
-list.innerHTML = products.map(p => `
+function card(p) {
+  return `
   <article class="item">
     <img src="${p.photo}" alt="${p.name}">
     <div class="item-body">
@@ -13,12 +14,21 @@ list.innerHTML = products.map(p => `
         <img src="images/Shopping-cart.png" alt="">
       </div>
     </div>
-  </article>`).join('');
+  </article>`;
+}
+
+function show(id, items) {
+  document.querySelector('#' + id).innerHTML = items.map(card).join('');
+}
+
+show('popular', products.slice(0, 6));
+show('new', products.slice(6, 12));
+show('cheap', products.slice(12));
 
 // Поиск: прячем карточки, где нет введённого текста
 document.querySelector('#search').addEventListener('input', event => {
   const text = event.target.value.toLowerCase();
-  list.querySelectorAll('.item').forEach((card, i) => {
-    card.hidden = !products[i].name.toLowerCase().includes(text);
+  document.querySelectorAll('.item').forEach(item => {
+    item.hidden = !item.querySelector('h3').textContent.toLowerCase().includes(text);
   });
 });

@@ -1,46 +1,56 @@
 <!DOCTYPE html>
 <html lang="uk">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Каталог | EcoFashion</title>
-  <link href="https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="catalog.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог | EcoFashion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Nunito:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="catalog.css">
 </head>
+
 <body class="catalog">
-  <div class="nav-wrap">
-    <menu class="y-center glass">
-                <div class="logo y-center">
-                    <img src="./images/icon 1.png" alt="logo" class="logo">
-                    <p class="txt-logo">EcoFashion</p>
-                </div>
-                <button class="burger" type="button" aria-label="Меню" aria-expanded="false">☰</button>
-                <div class="menu-btn y-center">
-                    <ul class="text-decoration-none">
-                        <li><a href="./index.html" class="buttons btn-glass text-decoration-none">Головна</a></li>
-                        <li><a href="./catalog.html" class="btn-prm btn-glass text-decoration-none">Каталог</a></li>
-                        <li><a href="./about.html" class="buttons btn-glass text-decoration-none">Про нас</a></li>
-                        <li><a href="./contacts.html" class="buttons btn-glass text-decoration-none">Контакти</a></li>
-                        <li><a href="./additional.html" class="buttons btn-glass text-decoration-none">Додатково</a>
-                        </li>
-                        <li><a href="./basket.html"><img src="./images/Shopping-cart.png" alt="basket"></a></li>
-                    </ul>
-                </div>
-                <div class="account">
-                    <a href="#"><img src="./images/Avatar.png" alt="account"></a>
-                    <a href="#" id="account-text">Акаунт</a>
-                </div>
-            </menu>
-  </div>
-  <main>
-    <input type="search" id="search" class="glass" placeholder="Пошук..." aria-label="Пошук">
-    <h1>Каталог</h1>
-    <h2>Популярне</h2>
-    <div id="list"></div>
-  </main>
-  <script src="products.js"></script>
-  <script src="catalog.js"></script>
-  <script src="script.js"></script>
+    <div class="nav-wrap">
+        <menu class="y-center glass">
+            <div class="logo y-center">
+                <img src="./images/icon 1.png" alt="logo" class="logo">
+                <p class="txt-logo">EcoFashion</p>
+            </div>
+            <button class="burger" type="button" aria-label="Меню" aria-expanded="false">☰</button>
+            <div class="menu-btn y-center">
+                <ul class="text-decoration-none">
+                    <li><a href="./index.html" class="buttons btn-glass text-decoration-none">Головна</a></li>
+                    <li><a href="./catalog.html" class="btn-prm btn-glass text-decoration-none">Каталог</a></li>
+                    <li><a href="./about.html" class="buttons btn-glass text-decoration-none">Про нас</a></li>
+                    <li><a href="./contacts.html" class="buttons btn-glass text-decoration-none">Контакти</a></li>
+                    <li><a href="./additional.html" class="buttons btn-glass text-decoration-none">Додатково</a>
+                    </li>
+                    <li><a href="./basket.html"><img src="./images/Shopping-cart.png" alt="basket"></a></li>
+                </ul>
+            </div>
+            <div class="account">
+                <a href="#"><img src="./images/Avatar.png" alt="account"></a>
+                <a href="#" id="account-text">Акаунт</a>
+            </div>
+        </menu>
+    </div>
+    <main>
+        <input type="search" id="search" class="glass" placeholder="Пошук..." aria-label="Пошук">
+        <h1>Каталог</h1>
+        <h2>Популярне</h2>
+        <div class="list" id="popular"></div>
+
+        <h2>Новинки</h2>
+        <div class="list" id="new"></div>
+
+        <h2>Доступне</h2>
+        <div class="list" id="cheap"></div>
+    </main>
+    <script src="products.js"></script>
+    <script src="catalog.js"></script>
+    <script src="script.js"></script>
 </body>
+
 </html>
