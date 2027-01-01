@@ -19,5 +19,5 @@ body.catalog { background: #161616; color: #fff; font-family: "Nunito", sans-ser
 .item h3 { font-size: 16px; }
 .item p { font-size: 12px; color: #ccc; }
 .item-bottom { display: flex; align-items: center; gap: 8px; margin-top: auto; font-size: 13px; }
-.item-bottom a { flex: 1; text-align: center; padding: 6px; border-radius: 8px; background: #2f4034; border: 1px solid #6B8F71; color: #fff; text-decoration: none; }
+.item-bottom a { flex: 1; text-align: center; padding: 6px; border-radius: 8px; background: #2f4034; color: #fff; text-decoration: none; }
 .item-bottom img { width: 18px; }

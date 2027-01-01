@@ -10,7 +10,7 @@ function card(p) {
       <p>${p.description}</p>
       <div class="item-bottom">
         <span>Ціна<br><b>€${p.price}</b></span>
-        <a href="product.html?id=${p.id}">Дивитись</a>
+        <a href="product.html?id=${p.id}" class="glass">Дивитись</a>
         <img src="images/Shopping-cart.png" alt="">
       </div>
     </div>
