@@ -16,8 +16,10 @@ h2 { font-size: 16px; }
 .sizes { display: flex; gap: 8px; }
 button { font: inherit; color: #fff; border: 0; border-radius: 24px; padding: 8px; cursor: pointer; }
 .sizes button { flex: 1; background: #666; }
-.sizes button.active { background: #161616; }
+.sizes button.active { background: rgba(22,22,22, 0.32); backdrop-filter: blur(10px);}
 .add { background: #2f4034; }
+.description { background-color: #666; padding: 16px; border-radius: 24px;}
+#description { color: #DBD6D3;}
 @media (max-width: 600px) {
   .product { grid-template-columns: 1fr; }
 }
